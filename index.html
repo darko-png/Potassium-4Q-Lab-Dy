@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My First Website</title>
+
+        <meta charset="UTF-8">
+        <meta name= "author" conenent="Darko Dy">
+    </head>
+    <body>
+        <form name="checkoutForm" action="checkout.html" onsubmit="return validateForm();">
+            <label for="username">Username:</label>
+            <input type="text" name="username" id="username" required>
+
+            <br><br>
+            
+            <input type="checkbox" name="blueberry" id="blueberry">
+            <label for="Blueberry">Blueberry : 60 P/piece</label>
+            <br>
+            <label for="amount_blueberry">Amount:</label>
+            <input type="number" name="amount_blueberry" id="amount_blueberry" required min="0" placeholder="how many would you like?">
+
+            <br><br>
+
+            <input type="checkbox" name="strawberry" id="strawberry">
+            <label for="strawberry">Strawberry : Php60/piece</label>
+            <br>
+            <label for="amount_strawberry">Amount:</label>
+            <input type="number" name="amount_strawberry" id="amount_strawberry" required min="0" placeholder="how many would you like?">
+
+            <br><br>
+
+            <label for="money">Money for Payment</label>
+            <input type="number" name="money" id="money" required>
+
+            <br><br>
+
+            <button type="submit">Submit</button>
+        </form>
+
+        <script src="index.js"></script>
+    </body>
+<html>
